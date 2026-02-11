@@ -19,7 +19,7 @@ function AttachmentsList({ list }: { list: Attachment[] }) {
     );
   }
   return (
-    <ul className="divide-y" style={{ divideColor: "var(--stone)" }}>
+    <ul className="divide-y divide-[var(--stone)]">
       {list.map((a) => (
         <li key={a.id} className="flex items-center justify-between px-4 py-3 hover:bg-[var(--paper)]">
           <div className="flex items-center gap-3">

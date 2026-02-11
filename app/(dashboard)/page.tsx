@@ -42,7 +42,7 @@ export default function DashboardPage() {
         <div className="px-6 py-4 border-b" style={{ borderColor: "var(--stone)" }}>
           <h2 className="font-semibold" style={{ color: "var(--ink)" }}>Recent activity</h2>
         </div>
-        <ul className="divide-y" style={{ divideColor: "var(--stone)" }}>
+        <ul className="divide-y divide-[var(--stone)]">
           {[
             { text: "Permit PER-2026-00142 moved to In Review", time: "Today, 10:32", href: "/permits/1" },
             { text: "Renewal invoice INV-001 sent to Oak Street Café", time: "Today, 09:15", href: "/licenses/renewals" },
