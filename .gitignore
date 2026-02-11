@@ -1,0 +1,27 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Build
+.next
+out
+build
+dist
+
+# Vercel
+.vercel
+
+# Debug
+npm-debug.log*
+.yarn-integrity
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea
+*.swp
+.DS_Store
